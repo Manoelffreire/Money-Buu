@@ -139,11 +139,12 @@ Money-Buu/
 | 1 | Modelagem UML, relacionamentos, armazenamento e protótipos | 06/11/2026 |
 | 2 | Implementação das classes e regras de negócio | 19/11/2026 |
 | 3 | Persistência dos dados e funcionalidades principais | 27/11/2026 |
-| 4 | Aplicação completa, documentação e apresentação | 02/12/2026 |
+| 4 | Aplicação completa, documentação e apresentação | 03/12/2026 |
 
 **Etapa Realizada:** Entrega 1 — Modelagem.
 **Etapa Realizada:** Entrega 2 - Núcleo do domínio;
-**Etapa Atual:** Entrega 3 - Persistência de dados
+**Etapa Realizada:** Entrega 3 - Persistência de dados;
+**Etapa Atual:** Entrega 4- Versão final.
 
 ## 👥 Equipe
 
